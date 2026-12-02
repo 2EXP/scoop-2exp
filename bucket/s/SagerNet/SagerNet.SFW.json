@@ -1,5 +1,5 @@
 {
-    "version": "1.14.6",
+    "version": "1.14.7",
     "description": "sing-box 的 Windows 图形客户端（机器级安装，含系统服务） | Windows GUI client for sing-box, installed machine-wide with the daemon service",
     "homepage": "https://sing-box.sagernet.org/clients/desktop",
     "license": {
@@ -21,12 +21,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFW-1.14.6-x64.exe#/dl.7z",
-            "hash": "2518326b62e040e9651c93dc37d39b2140a0b934c12e4251610ed97689bcc78e"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-x64.exe#/dl.7z",
+            "hash": "8b9b8648c47bbb93603d11a1cf8765bd99dde8fb059eac6891db7c338c1f25aa"
         },
         "arm64": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFW-1.14.6-arm64.exe#/dl.7z",
-            "hash": "d0108e536ade8f50c634bda39b25aea268ae0ec1aa1e9558ad347d31664392a6"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-arm64.exe#/dl.7z",
+            "hash": "91ff6ab3eacc15be9bc37e58acc8017e16c780b2038a9575e537b447c1703b95"
         }
     },
     "location": "$env:ProgramFiles\\sing-box",

@@ -1,5 +1,5 @@
 {
-    "version": "2.02.2609250",
+    "version": "2.02.2611301",
     "description": "微信开发者工具：帮助开发者简单高效地开发和调试微信小程序与公众号网页 | Weixin DevTools - develop and debug WeChat Mini Programs and Official Account web pages efficiently",
     "homepage": "https://developers.weixin.qq.com/miniprogram/dev/devtools/devtools.html",
     "license": {
@@ -19,8 +19,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://dldir1v6.qq.com/WechatWebDev/release/be1ec64cf6184b0fa64091919793f068/wechat_devtools_2.02.2609250_win32_x64.exe",
-            "hash": "6af4acb487883f4335206171e13b9b42a27ba2b8434ee3fe83a5f43d5d49f9b8"
+            "url": "https://dldir1v6.qq.com/WechatWebDev/release/be1ec64cf6184b0fa64091919793f068/wechat_devtools_2.02.2611301_win32_x64.exe",
+            "hash": "93695a4cb643e5d6c81c453b042c27e18d1c122f268732ec63cdc17639098e54"
         }
     },
     "extract_to": "app",
